@@ -1,0 +1,21 @@
+INVITACIONES DIGITALES MP — VERSIÓN 5.0 (SIMULADOR INTERACTIVO COMPLETO)
+
+Ver el sitio ahora mismo:
+Descomprimí la carpeta y abrí index.html directamente en tu navegador (funciona 100% local y en hosting).
+
+Novedades de la versión 5.0:
+- Simulador de invitación completo y navegable dentro del celular (js/simulador.js):
+  * Apertura interactiva con sobre y arranque musical.
+  * Reproductor de música real con Web Audio API (3 melodías genéricas instrumentales 100% offline, play/pausa, cambio de pista, ecualizador vivo y silencio).
+  * Portada con marco en arco y posibilidad de subir de 1 a 6 fotos reales desde la PC o celular para probar en vivo.
+  * Dedicatoria, fecha destacada estilo vitral y cuenta regresiva en tiempo real.
+  * Carrusel de fotos interactivo con flechas, puntos indicadores, gesto táctil (swipe) y auto-reproducción.
+  * Hora y lugar con botón de ubicación, Itinerario vertical alternado (dinámico según el evento elegido: 15 años, Casamiento, Infantil, Bautismo o Baby Shower).
+  * Tarjetas de Código de vestimenta, Lluvia de sobres (con Alias de prueba copiable) e Importante.
+  * Formulario real de confirmación de asistencia (RSVP) con confeti y cierre emotivo.
+  * Conmutador instantáneo entre "📱 Invitación Completa" y "💎 Tarjeta 3D" (Three.js).
+
+Antes de publicar en hosting:
+1. js/config.js: revisá el número de WhatsApp (5493794394807 o 543794394807 según cómo abra tu cuenta).
+2. admin.php: cambiá la clave 'cambiar' por una segura (mínimo 8 caracteres).
+3. Cargá tus diseños desde admin.php o en data/catalogo.js.

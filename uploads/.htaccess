@@ -1,0 +1,8 @@
+<FilesMatch "\.(php|phtml|phar|cgi|pl)$">
+  Require all denied
+</FilesMatch>
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Content-Security-Policy "sandbox allow-scripts allow-popups"
+  </FilesMatch>
+</IfModule>
