@@ -19,3 +19,6 @@ Antes de publicar en hosting:
 1. js/config.js: revisá el número de WhatsApp (5493794394807 o 543794394807 según cómo abra tu cuenta).
 2. admin.php: cambiá la clave 'cambiar' por una segura (mínimo 8 caracteres).
 3. Cargá tus diseños desde admin.php o en data/catalogo.js.
+
+
+# Recordar que en las muestras los tipos disponibles son "web" "imagen" y "video"

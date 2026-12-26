@@ -1,21 +1,5 @@
 window.CATALOGO = [
   {
-    "titulo": "Sofía, mis 15",
-    "categoria": "15 años",
-    "tipo": "web",
-    "archivo": "uploads/ejemplo-web.html",
-    "descripcion": "Invitación web interactiva con cuenta regresiva, brillo dorado y confirmación por WhatsApp.",
-    "destacado": true
-  },
-  {
-    "titulo": "Ana y Leo",
-    "categoria": "Casamientos",
-    "tipo": "imagen",
-    "archivo": "uploads/ejemplo-imagen.jpg",
-    "descripcion": "Diseño elegante minimalista en verde esmeralda y dorado, ideal para enviar por WhatsApp.",
-    "destacado": false
-  },
-  {
     "titulo": "Cumple de Mateo",
     "categoria": "Cumpleaños",
     "tipo": "video",
@@ -65,6 +49,22 @@ window.CATALOGO = [
   },
   {
     "titulo": "Cumple de Alfon",
+    "categoria": "Cumpleaños",
+    "tipo": "video",
+    "archivo": "uploads/guerreraskpop.mp4",
+    "descripcion": "Video invitación animada con transiciones dinámicas y música festiva.",
+    "destacado": true
+  },
+  {
+    "titulo": "Cumple de Juan Martin",
+    "categoria": "Cumpleaños",
+    "tipo": "video",
+    "archivo": "uploads/mickey2.mp4",
+    "descripcion": "Video invitación animada con transiciones dinámicas y música festiva.",
+    "destacado": true
+  },
+  {
+    "titulo": "Cumple de Neytan",
     "categoria": "Cumpleaños",
     "tipo": "video",
     "archivo": "uploads/guerreraskpop.mp4",
